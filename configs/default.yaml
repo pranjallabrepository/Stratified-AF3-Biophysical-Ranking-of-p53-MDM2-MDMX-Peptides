@@ -1,0 +1,51 @@
+project:
+  name: p53-mdm2-af3-ppi-ranking
+  random_seed: 42
+
+receptors:
+  primary:
+    - MDM2_core_17_125
+    - MDM2_lid_1_125
+    - MDMX_core_15_129
+  diagnostic_controls:
+    - MDM2_core_25_109
+    - MDM2_full
+
+alphafold_server:
+  dialect: alphafoldserver
+  version: 1
+  max_jobs_per_file: 30
+  max_tokens_per_job: 5000
+  use_structure_template: true
+  pilot_seeds: [101, 202, 303, 404, 505]
+
+scoring:
+  ipsae_pae_cutoff: 10.0
+  ipsae_d0_min: 1.0
+  ipsae2_d0_min: 2.0
+  ipsae_binder_threshold: 0.61
+  lis_pae_cutoff: 12.0
+  pdockq2_contact_cutoff: 8.0
+  pdockq2_d0: 10.0
+  pdockq2_L: 1.31
+  pdockq2_k: 0.075
+  pdockq2_x0: 84.733
+  pdockq2_b: 0.005
+  pdockq2_acceptable_threshold: 0.23
+  heavy_atom_contact_cutoff: 4.5
+  clash_distance_cutoff: 2.0
+  temperature_kelvin: 298.15
+
+spr_validation:
+  target_panel_size: 24
+  stratum_quotas:
+    Anchor_Strong: 2
+    Anchor_Moderate: 2
+    Designed_High: 6
+    Designed_Medium: 6
+    Designed_GrayZone: 4
+    Control_Weak: 2
+    Control_Negative: 2
+  n_bootstrap: 2000
+  n_permutations: 2000
+  strong_binder_kd_cutoff_nm: 50.0

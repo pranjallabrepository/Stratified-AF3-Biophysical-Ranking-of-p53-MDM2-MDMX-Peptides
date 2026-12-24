@@ -1,0 +1,9 @@
+job_name,n_models,top_sample_id,iptm_mean,iptm_std,ipsae_min_mean,ipsae_min_std,ipsae_min_top,pdockq2_min_mean,lis_mean,min_pae_best,pocket_engagement_top,composite_rank_score_mean,composite_rank_score_top,is_synthetic
+mdm2_core_17_125__p53_3a_mutant,5,model_0,0.348,0.0,0.0,0.0,0.0,0.0,0.0,17.64,0.0,0.0522,0.0522,True
+mdm2_core_17_125__p53_f19y,5,model_2,0.6644,0.0,0.0799,0.0018,0.0818,0.3361,0.6971,2.235,0.7143,0.3868,0.38899,True
+mdm2_core_17_125__p53_l22y_p27a,5,model_2,0.8132,0.0,0.4293,0.0139,0.45114,0.7179,0.8995,0.715,0.7143,0.6673,0.67537,True
+mdm2_core_17_125__p53_w23a,5,model_0,0.5032,0.0,0.0,0.0,0.0,0.0,0.0,17.64,0.0,0.0755,0.07548,True
+mdm2_core_17_125__pdi,5,model_2,0.8256,0.0,0.4658,0.0149,0.48885,0.7492,0.9079,0.65,0.7143,0.6915,0.69987,True
+mdm2_core_17_125__pmi,5,model_2,0.844,0.0,0.5142,0.0165,0.53993,0.7696,0.9163,0.65,0.7143,0.7179,0.72725,True
+mdm2_core_17_125__scrambled_p53_control,5,model_0,0.352,0.0,0.0,0.0,0.0,0.0,0.0,17.64,0.0,0.0528,0.0528,True
+mdm2_core_17_125__wt_p53_15_29,5,model_2,0.746,0.0,0.2456,0.007,0.2566,0.5781,0.8495,1.315,0.7143,0.548,0.55232,True

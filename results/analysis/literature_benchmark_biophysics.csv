@@ -1,0 +1,8 @@
+sequence,length,molecular_weight_da,net_charge_ph74_uncapped,net_charge_ph74_capped,isoelectric_point,gravy_hydropathy,helix_propensity_score,internal_proline_count,has_canonical_triad,triad_motif,triad_anchor_score,mdm2_biophys_prior,mdmx_biophys_prior,dual_target_balance,aggregation_risk_flag,tryptic_cleavage_sites,solubility_risk_flag,peptide_id,role,mdm2_kd_nm,mdmx_kd_nm,slide9_iptm_mean,mdm2_delta_g_kcal_mol,mdmx_delta_g_kcal_mol
+TSFAEYWNLLSP,12,1427.58,-1.202,-1.001,3.6,-0.075,0.7668,0,True,F@3-W@7-L@10,0.978,0.9274,0.9774,0.9274,False,0,False,PMI,Anchor_Strong,3.4,4.2,0.844,-11.553,-11.428
+LTFEHYWAQLTS,12,1495.65,-1.164,-0.963,5.072,-0.2,0.7749,0,True,F@3-W@7-L@10,0.978,0.9294,0.9794,0.9294,False,0,False,pDI,Anchor_Strong,3.6,6.1,,-11.519,-11.207
+ETFEHWWSQLLS,12,1562.7,-2.161,-1.961,4.158,-0.617,0.7634,0,True,F@3-W@7-L@10,0.934,0.8979,0.8579,0.8579,False,0,False,pDIQ,Anchor_Strong,8.0,110.0,,-11.046,-9.493
+SQETFSDLWKLLPEN,15,1806.99,-2.2,-1.999,3.829,-0.8,0.643,1,True,F@5-W@9-L@12,0.7635,0.757,0.717,0.717,False,1,False,WT_p53_15_29,Anchor_Moderate,140.0,270.0,0.746,-9.35,-8.961
+ETFSDLWKLLPE,12,1477.68,-2.2,-1.999,3.829,-0.35,0.7738,1,True,F@3-W@7-L@10,0.7635,0.7897,0.7497,0.7497,False,1,False,WT_p53_17_28,Anchor_Moderate,460.0,655.0,,-8.646,-8.436
+SQETASDLAKLAPEN,15,1573.68,-2.2,-1.999,3.829,-0.82,0.6927,1,False,NONE,0.0,0.126,0.126,0.126,False,1,False,p53_3A_mutant,Control_Negative,,,0.348,,
+WLFTLSPDQESLEKN,15,1806.99,-2.2,-1.999,3.829,-0.8,0.643,1,False,NONE,0.0,0.1241,0.1241,0.1241,False,1,False,Scrambled_p53_control,Control_Negative,,,0.352,,

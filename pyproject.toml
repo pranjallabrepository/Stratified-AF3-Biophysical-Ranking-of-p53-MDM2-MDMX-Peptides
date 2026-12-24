@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "p53-mdm2-af3-ppi-ranking"
+version = "0.2.0"
+description = "Computational framework for AlphaFold 3 peptide variant ranking against MDM2 and MDMX: sequence/control design, AF3 Server batch JSON tooling, PAE/mmCIF multi-metric scoring (ipTM, ipSAE, ipSAE2, pDockQ2, LIS), biophysical pocket-pharmacophore scoring, uniform 35-peptide SPR validation, and executed manuscript notebook."
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+authors = [
+  {name = "Pranjal Kumar Singh"}
+]
+dependencies = [
+  "numpy>=1.26",
+  "scipy>=1.11",
+  "scikit-learn>=1.4",
+  "pandas>=2.1",
+  "pyyaml>=6.0",
+  "matplotlib>=3.8",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0",
+]
+notebook = [
+  "jupyter>=1.1",
+  "nbformat>=5.10",
+  "nbconvert>=7.16",
+  "ipykernel>=6.29",
+]
+
+[project.scripts]
+p53-mdm2-pipeline = "p53_mdm2_af3.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

@@ -1,0 +1,302 @@
+[
+  {
+    "job_name": "MDM2_core_17_125__PMI",
+    "sanitized_name": "MDM2_core_17_125__PMI",
+    "receptor_id": "MDM2_core_17_125",
+    "receptor_len": 109,
+    "peptide_id": "PMI",
+    "peptide_seq": "TSFAEYWNLLSP",
+    "peptide_len": 12,
+    "total_tokens": 121
+  },
+  {
+    "job_name": "MDM2_core_17_125__pDI",
+    "sanitized_name": "MDM2_core_17_125__pDI",
+    "receptor_id": "MDM2_core_17_125",
+    "receptor_len": 109,
+    "peptide_id": "pDI",
+    "peptide_seq": "LTFEHYWAQLTS",
+    "peptide_len": 12,
+    "total_tokens": 121
+  },
+  {
+    "job_name": "MDM2_core_17_125__pDIQ",
+    "sanitized_name": "MDM2_core_17_125__pDIQ",
+    "receptor_id": "MDM2_core_17_125",
+    "receptor_len": 109,
+    "peptide_id": "pDIQ",
+    "peptide_seq": "ETFEHWWSQLLS",
+    "peptide_len": 12,
+    "total_tokens": 121
+  },
+  {
+    "job_name": "MDM2_core_17_125__WT_p53_15_29",
+    "sanitized_name": "MDM2_core_17_125__WT_p53_15_29",
+    "receptor_id": "MDM2_core_17_125",
+    "receptor_len": 109,
+    "peptide_id": "WT_p53_15_29",
+    "peptide_seq": "SQETFSDLWKLLPEN",
+    "peptide_len": 15,
+    "total_tokens": 124
+  },
+  {
+    "job_name": "MDM2_core_17_125__WT_p53_17_28",
+    "sanitized_name": "MDM2_core_17_125__WT_p53_17_28",
+    "receptor_id": "MDM2_core_17_125",
+    "receptor_len": 109,
+    "peptide_id": "WT_p53_17_28",
+    "peptide_seq": "ETFSDLWKLLPE",
+    "peptide_len": 12,
+    "total_tokens": 121
+  },
+  {
+    "job_name": "MDM2_core_17_125__p53_3A_mutant",
+    "sanitized_name": "MDM2_core_17_125__p53_3A_mutant",
+    "receptor_id": "MDM2_core_17_125",
+    "receptor_len": 109,
+    "peptide_id": "p53_3A_mutant",
+    "peptide_seq": "SQETASDLAKLAPEN",
+    "peptide_len": 15,
+    "total_tokens": 124
+  },
+  {
+    "job_name": "MDM2_core_17_125__Scrambled_p53_control",
+    "sanitized_name": "MDM2_core_17_125__Scrambled_p53_control",
+    "receptor_id": "MDM2_core_17_125",
+    "receptor_len": 109,
+    "peptide_id": "Scrambled_p53_control",
+    "peptide_seq": "WLFTLSPDQESLEKN",
+    "peptide_len": 15,
+    "total_tokens": 124
+  },
+  {
+    "job_name": "MDM2_core_17_125__PMI_3A_mutant",
+    "sanitized_name": "MDM2_core_17_125__PMI_3A_mutant",
+    "receptor_id": "MDM2_core_17_125",
+    "receptor_len": 109,
+    "peptide_id": "PMI_3A_mutant",
+    "peptide_seq": "TSAAEYANLASP",
+    "peptide_len": 12,
+    "total_tokens": 121
+  },
+  {
+    "job_name": "MDM2_core_17_125__p53_P27A",
+    "sanitized_name": "MDM2_core_17_125__p53_P27A",
+    "receptor_id": "MDM2_core_17_125",
+    "receptor_len": 109,
+    "peptide_id": "p53_P27A",
+    "peptide_seq": "SQETFSDLWKLLAEN",
+    "peptide_len": 15,
+    "total_tokens": 124
+  },
+  {
+    "job_name": "MDM2_core_17_125__p53_L22Y_P27A",
+    "sanitized_name": "MDM2_core_17_125__p53_L22Y_P27A",
+    "receptor_id": "MDM2_core_17_125",
+    "receptor_len": 109,
+    "peptide_id": "p53_L22Y_P27A",
+    "peptide_seq": "SQETFSDYWKLLAEN",
+    "peptide_len": 15,
+    "total_tokens": 124
+  },
+  {
+    "job_name": "MDM2_lid_1_125__PMI",
+    "sanitized_name": "MDM2_lid_1_125__PMI",
+    "receptor_id": "MDM2_lid_1_125",
+    "receptor_len": 125,
+    "peptide_id": "PMI",
+    "peptide_seq": "TSFAEYWNLLSP",
+    "peptide_len": 12,
+    "total_tokens": 137
+  },
+  {
+    "job_name": "MDM2_lid_1_125__pDI",
+    "sanitized_name": "MDM2_lid_1_125__pDI",
+    "receptor_id": "MDM2_lid_1_125",
+    "receptor_len": 125,
+    "peptide_id": "pDI",
+    "peptide_seq": "LTFEHYWAQLTS",
+    "peptide_len": 12,
+    "total_tokens": 137
+  },
+  {
+    "job_name": "MDM2_lid_1_125__pDIQ",
+    "sanitized_name": "MDM2_lid_1_125__pDIQ",
+    "receptor_id": "MDM2_lid_1_125",
+    "receptor_len": 125,
+    "peptide_id": "pDIQ",
+    "peptide_seq": "ETFEHWWSQLLS",
+    "peptide_len": 12,
+    "total_tokens": 137
+  },
+  {
+    "job_name": "MDM2_lid_1_125__WT_p53_15_29",
+    "sanitized_name": "MDM2_lid_1_125__WT_p53_15_29",
+    "receptor_id": "MDM2_lid_1_125",
+    "receptor_len": 125,
+    "peptide_id": "WT_p53_15_29",
+    "peptide_seq": "SQETFSDLWKLLPEN",
+    "peptide_len": 15,
+    "total_tokens": 140
+  },
+  {
+    "job_name": "MDM2_lid_1_125__WT_p53_17_28",
+    "sanitized_name": "MDM2_lid_1_125__WT_p53_17_28",
+    "receptor_id": "MDM2_lid_1_125",
+    "receptor_len": 125,
+    "peptide_id": "WT_p53_17_28",
+    "peptide_seq": "ETFSDLWKLLPE",
+    "peptide_len": 12,
+    "total_tokens": 137
+  },
+  {
+    "job_name": "MDM2_lid_1_125__p53_3A_mutant",
+    "sanitized_name": "MDM2_lid_1_125__p53_3A_mutant",
+    "receptor_id": "MDM2_lid_1_125",
+    "receptor_len": 125,
+    "peptide_id": "p53_3A_mutant",
+    "peptide_seq": "SQETASDLAKLAPEN",
+    "peptide_len": 15,
+    "total_tokens": 140
+  },
+  {
+    "job_name": "MDM2_lid_1_125__Scrambled_p53_control",
+    "sanitized_name": "MDM2_lid_1_125__Scrambled_p53_control",
+    "receptor_id": "MDM2_lid_1_125",
+    "receptor_len": 125,
+    "peptide_id": "Scrambled_p53_control",
+    "peptide_seq": "WLFTLSPDQESLEKN",
+    "peptide_len": 15,
+    "total_tokens": 140
+  },
+  {
+    "job_name": "MDM2_lid_1_125__PMI_3A_mutant",
+    "sanitized_name": "MDM2_lid_1_125__PMI_3A_mutant",
+    "receptor_id": "MDM2_lid_1_125",
+    "receptor_len": 125,
+    "peptide_id": "PMI_3A_mutant",
+    "peptide_seq": "TSAAEYANLASP",
+    "peptide_len": 12,
+    "total_tokens": 137
+  },
+  {
+    "job_name": "MDM2_lid_1_125__p53_P27A",
+    "sanitized_name": "MDM2_lid_1_125__p53_P27A",
+    "receptor_id": "MDM2_lid_1_125",
+    "receptor_len": 125,
+    "peptide_id": "p53_P27A",
+    "peptide_seq": "SQETFSDLWKLLAEN",
+    "peptide_len": 15,
+    "total_tokens": 140
+  },
+  {
+    "job_name": "MDM2_lid_1_125__p53_L22Y_P27A",
+    "sanitized_name": "MDM2_lid_1_125__p53_L22Y_P27A",
+    "receptor_id": "MDM2_lid_1_125",
+    "receptor_len": 125,
+    "peptide_id": "p53_L22Y_P27A",
+    "peptide_seq": "SQETFSDYWKLLAEN",
+    "peptide_len": 15,
+    "total_tokens": 140
+  },
+  {
+    "job_name": "MDMX_core_15_129__PMI",
+    "sanitized_name": "MDMX_core_15_129__PMI",
+    "receptor_id": "MDMX_core_15_129",
+    "receptor_len": 115,
+    "peptide_id": "PMI",
+    "peptide_seq": "TSFAEYWNLLSP",
+    "peptide_len": 12,
+    "total_tokens": 127
+  },
+  {
+    "job_name": "MDMX_core_15_129__pDI",
+    "sanitized_name": "MDMX_core_15_129__pDI",
+    "receptor_id": "MDMX_core_15_129",
+    "receptor_len": 115,
+    "peptide_id": "pDI",
+    "peptide_seq": "LTFEHYWAQLTS",
+    "peptide_len": 12,
+    "total_tokens": 127
+  },
+  {
+    "job_name": "MDMX_core_15_129__pDIQ",
+    "sanitized_name": "MDMX_core_15_129__pDIQ",
+    "receptor_id": "MDMX_core_15_129",
+    "receptor_len": 115,
+    "peptide_id": "pDIQ",
+    "peptide_seq": "ETFEHWWSQLLS",
+    "peptide_len": 12,
+    "total_tokens": 127
+  },
+  {
+    "job_name": "MDMX_core_15_129__WT_p53_15_29",
+    "sanitized_name": "MDMX_core_15_129__WT_p53_15_29",
+    "receptor_id": "MDMX_core_15_129",
+    "receptor_len": 115,
+    "peptide_id": "WT_p53_15_29",
+    "peptide_seq": "SQETFSDLWKLLPEN",
+    "peptide_len": 15,
+    "total_tokens": 130
+  },
+  {
+    "job_name": "MDMX_core_15_129__WT_p53_17_28",
+    "sanitized_name": "MDMX_core_15_129__WT_p53_17_28",
+    "receptor_id": "MDMX_core_15_129",
+    "receptor_len": 115,
+    "peptide_id": "WT_p53_17_28",
+    "peptide_seq": "ETFSDLWKLLPE",
+    "peptide_len": 12,
+    "total_tokens": 127
+  },
+  {
+    "job_name": "MDMX_core_15_129__p53_3A_mutant",
+    "sanitized_name": "MDMX_core_15_129__p53_3A_mutant",
+    "receptor_id": "MDMX_core_15_129",
+    "receptor_len": 115,
+    "peptide_id": "p53_3A_mutant",
+    "peptide_seq": "SQETASDLAKLAPEN",
+    "peptide_len": 15,
+    "total_tokens": 130
+  },
+  {
+    "job_name": "MDMX_core_15_129__Scrambled_p53_control",
+    "sanitized_name": "MDMX_core_15_129__Scrambled_p53_control",
+    "receptor_id": "MDMX_core_15_129",
+    "receptor_len": 115,
+    "peptide_id": "Scrambled_p53_control",
+    "peptide_seq": "WLFTLSPDQESLEKN",
+    "peptide_len": 15,
+    "total_tokens": 130
+  },
+  {
+    "job_name": "MDMX_core_15_129__PMI_3A_mutant",
+    "sanitized_name": "MDMX_core_15_129__PMI_3A_mutant",
+    "receptor_id": "MDMX_core_15_129",
+    "receptor_len": 115,
+    "peptide_id": "PMI_3A_mutant",
+    "peptide_seq": "TSAAEYANLASP",
+    "peptide_len": 12,
+    "total_tokens": 127
+  },
+  {
+    "job_name": "MDMX_core_15_129__p53_P27A",
+    "sanitized_name": "MDMX_core_15_129__p53_P27A",
+    "receptor_id": "MDMX_core_15_129",
+    "receptor_len": 115,
+    "peptide_id": "p53_P27A",
+    "peptide_seq": "SQETFSDLWKLLAEN",
+    "peptide_len": 15,
+    "total_tokens": 130
+  },
+  {
+    "job_name": "MDMX_core_15_129__p53_L22Y_P27A",
+    "sanitized_name": "MDMX_core_15_129__p53_L22Y_P27A",
+    "receptor_id": "MDMX_core_15_129",
+    "receptor_len": 115,
+    "peptide_id": "p53_L22Y_P27A",
+    "peptide_seq": "SQETFSDYWKLLAEN",
+    "peptide_len": 15,
+    "total_tokens": 130
+  }
+]
