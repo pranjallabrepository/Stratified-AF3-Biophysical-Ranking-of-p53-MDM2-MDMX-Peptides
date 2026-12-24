@@ -1,0 +1,842 @@
+[
+  {
+    "name": "MDM2_core_25_109__PMI_WT",
+    "modelSeeds": [
+      101,
+      202,
+      303,
+      404,
+      505
+    ],
+    "sequences": [
+      {
+        "proteinChain": {
+          "sequence": "ETLVRPKPLLLKLLKSVGAQKDTYTMKEVLFYLGQYIMTKRLYDEKQQHIVYCSNDLLGDLFGVPSFSVKEHRKIYTMIYRNLVV",
+          "count": 1,
+          "useStructureTemplate": true
+        }
+      },
+      {
+        "proteinChain": {
+          "sequence": "TSFAEYWNLLSP",
+          "count": 1,
+          "useStructureTemplate": true
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 1
+  },
+  {
+    "name": "MDM2_core_25_109__PMI_T1A",
+    "modelSeeds": [
+      101,
+      202,
+      303,
+      404,
+      505
+    ],
+    "sequences": [
+      {
+        "proteinChain": {
+          "sequence": "ETLVRPKPLLLKLLKSVGAQKDTYTMKEVLFYLGQYIMTKRLYDEKQQHIVYCSNDLLGDLFGVPSFSVKEHRKIYTMIYRNLVV",
+          "count": 1,
+          "useStructureTemplate": true
+        }
+      },
+      {
+        "proteinChain": {
+          "sequence": "ASFAEYWNLLSP",
+          "count": 1,
+          "useStructureTemplate": true
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 1
+  },
+  {
+    "name": "MDM2_core_25_109__PMI_S2A",
+    "modelSeeds": [
+      101,
+      202,
+      303,
+      404,
+      505
+    ],
+    "sequences": [
+      {
+        "proteinChain": {
+          "sequence": "ETLVRPKPLLLKLLKSVGAQKDTYTMKEVLFYLGQYIMTKRLYDEKQQHIVYCSNDLLGDLFGVPSFSVKEHRKIYTMIYRNLVV",
+          "count": 1,
+          "useStructureTemplate": true
+        }
+      },
+      {
+        "proteinChain": {
+          "sequence": "TAFAEYWNLLSP",
+          "count": 1,
+          "useStructureTemplate": true
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 1
+  },
+  {
+    "name": "MDM2_core_25_109__PMI_F3A",
+    "modelSeeds": [
+      101,
+      202,
+      303,
+      404,
+      505
+    ],
+    "sequences": [
+      {
+        "proteinChain": {
+          "sequence": "ETLVRPKPLLLKLLKSVGAQKDTYTMKEVLFYLGQYIMTKRLYDEKQQHIVYCSNDLLGDLFGVPSFSVKEHRKIYTMIYRNLVV",
+          "count": 1,
+          "useStructureTemplate": true
+        }
+      },
+      {
+        "proteinChain": {
+          "sequence": "TSAAEYWNLLSP",
+          "count": 1,
+          "useStructureTemplate": true
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 1
+  },
+  {
+    "name": "MDM2_core_25_109__PMI_E5A",
+    "modelSeeds": [
+      101,
+      202,
+      303,
+      404,
+      505
+    ],
+    "sequences": [
+      {
+        "proteinChain": {
+          "sequence": "ETLVRPKPLLLKLLKSVGAQKDTYTMKEVLFYLGQYIMTKRLYDEKQQHIVYCSNDLLGDLFGVPSFSVKEHRKIYTMIYRNLVV",
+          "count": 1,
+          "useStructureTemplate": true
+        }
+      },
+      {
+        "proteinChain": {
+          "sequence": "TSFAAYWNLLSP",
+          "count": 1,
+          "useStructureTemplate": true
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 1
+  },
+  {
+    "name": "MDM2_core_25_109__PMI_Y6A",
+    "modelSeeds": [
+      101,
+      202,
+      303,
+      404,
+      505
+    ],
+    "sequences": [
+      {
+        "proteinChain": {
+          "sequence": "ETLVRPKPLLLKLLKSVGAQKDTYTMKEVLFYLGQYIMTKRLYDEKQQHIVYCSNDLLGDLFGVPSFSVKEHRKIYTMIYRNLVV",
+          "count": 1,
+          "useStructureTemplate": true
+        }
+      },
+      {
+        "proteinChain": {
+          "sequence": "TSFAEAWNLLSP",
+          "count": 1,
+          "useStructureTemplate": true
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 1
+  },
+  {
+    "name": "MDM2_core_25_109__PMI_W7A",
+    "modelSeeds": [
+      101,
+      202,
+      303,
+      404,
+      505
+    ],
+    "sequences": [
+      {
+        "proteinChain": {
+          "sequence": "ETLVRPKPLLLKLLKSVGAQKDTYTMKEVLFYLGQYIMTKRLYDEKQQHIVYCSNDLLGDLFGVPSFSVKEHRKIYTMIYRNLVV",
+          "count": 1,
+          "useStructureTemplate": true
+        }
+      },
+      {
+        "proteinChain": {
+          "sequence": "TSFAEYANLLSP",
+          "count": 1,
+          "useStructureTemplate": true
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 1
+  },
+  {
+    "name": "MDM2_core_25_109__PMI_N8A",
+    "modelSeeds": [
+      101,
+      202,
+      303,
+      404,
+      505
+    ],
+    "sequences": [
+      {
+        "proteinChain": {
+          "sequence": "ETLVRPKPLLLKLLKSVGAQKDTYTMKEVLFYLGQYIMTKRLYDEKQQHIVYCSNDLLGDLFGVPSFSVKEHRKIYTMIYRNLVV",
+          "count": 1,
+          "useStructureTemplate": true
+        }
+      },
+      {
+        "proteinChain": {
+          "sequence": "TSFAEYWALLSP",
+          "count": 1,
+          "useStructureTemplate": true
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 1
+  },
+  {
+    "name": "MDM2_core_25_109__PMI_L9A",
+    "modelSeeds": [
+      101,
+      202,
+      303,
+      404,
+      505
+    ],
+    "sequences": [
+      {
+        "proteinChain": {
+          "sequence": "ETLVRPKPLLLKLLKSVGAQKDTYTMKEVLFYLGQYIMTKRLYDEKQQHIVYCSNDLLGDLFGVPSFSVKEHRKIYTMIYRNLVV",
+          "count": 1,
+          "useStructureTemplate": true
+        }
+      },
+      {
+        "proteinChain": {
+          "sequence": "TSFAEYWNALSP",
+          "count": 1,
+          "useStructureTemplate": true
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 1
+  },
+  {
+    "name": "MDM2_core_25_109__PMI_L10A",
+    "modelSeeds": [
+      101,
+      202,
+      303,
+      404,
+      505
+    ],
+    "sequences": [
+      {
+        "proteinChain": {
+          "sequence": "ETLVRPKPLLLKLLKSVGAQKDTYTMKEVLFYLGQYIMTKRLYDEKQQHIVYCSNDLLGDLFGVPSFSVKEHRKIYTMIYRNLVV",
+          "count": 1,
+          "useStructureTemplate": true
+        }
+      },
+      {
+        "proteinChain": {
+          "sequence": "TSFAEYWNLASP",
+          "count": 1,
+          "useStructureTemplate": true
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 1
+  },
+  {
+    "name": "MDM2_core_25_109__PMI_S11A",
+    "modelSeeds": [
+      101,
+      202,
+      303,
+      404,
+      505
+    ],
+    "sequences": [
+      {
+        "proteinChain": {
+          "sequence": "ETLVRPKPLLLKLLKSVGAQKDTYTMKEVLFYLGQYIMTKRLYDEKQQHIVYCSNDLLGDLFGVPSFSVKEHRKIYTMIYRNLVV",
+          "count": 1,
+          "useStructureTemplate": true
+        }
+      },
+      {
+        "proteinChain": {
+          "sequence": "TSFAEYWNLLAP",
+          "count": 1,
+          "useStructureTemplate": true
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 1
+  },
+  {
+    "name": "MDM2_core_25_109__PMI_P12A",
+    "modelSeeds": [
+      101,
+      202,
+      303,
+      404,
+      505
+    ],
+    "sequences": [
+      {
+        "proteinChain": {
+          "sequence": "ETLVRPKPLLLKLLKSVGAQKDTYTMKEVLFYLGQYIMTKRLYDEKQQHIVYCSNDLLGDLFGVPSFSVKEHRKIYTMIYRNLVV",
+          "count": 1,
+          "useStructureTemplate": true
+        }
+      },
+      {
+        "proteinChain": {
+          "sequence": "TSFAEYWNLLSA",
+          "count": 1,
+          "useStructureTemplate": true
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 1
+  },
+  {
+    "name": "MDM2_core_25_109__PMI_1_10",
+    "modelSeeds": [
+      101,
+      202,
+      303,
+      404,
+      505
+    ],
+    "sequences": [
+      {
+        "proteinChain": {
+          "sequence": "ETLVRPKPLLLKLLKSVGAQKDTYTMKEVLFYLGQYIMTKRLYDEKQQHIVYCSNDLLGDLFGVPSFSVKEHRKIYTMIYRNLVV",
+          "count": 1,
+          "useStructureTemplate": true
+        }
+      },
+      {
+        "proteinChain": {
+          "sequence": "TSFAEYWNLL",
+          "count": 1,
+          "useStructureTemplate": true
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 1
+  },
+  {
+    "name": "MDM2_core_25_109__PMI_2_10",
+    "modelSeeds": [
+      101,
+      202,
+      303,
+      404,
+      505
+    ],
+    "sequences": [
+      {
+        "proteinChain": {
+          "sequence": "ETLVRPKPLLLKLLKSVGAQKDTYTMKEVLFYLGQYIMTKRLYDEKQQHIVYCSNDLLGDLFGVPSFSVKEHRKIYTMIYRNLVV",
+          "count": 1,
+          "useStructureTemplate": true
+        }
+      },
+      {
+        "proteinChain": {
+          "sequence": "SFAEYWNLL",
+          "count": 1,
+          "useStructureTemplate": true
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 1
+  },
+  {
+    "name": "MDM2_core_25_109__PMI_3_10",
+    "modelSeeds": [
+      101,
+      202,
+      303,
+      404,
+      505
+    ],
+    "sequences": [
+      {
+        "proteinChain": {
+          "sequence": "ETLVRPKPLLLKLLKSVGAQKDTYTMKEVLFYLGQYIMTKRLYDEKQQHIVYCSNDLLGDLFGVPSFSVKEHRKIYTMIYRNLVV",
+          "count": 1,
+          "useStructureTemplate": true
+        }
+      },
+      {
+        "proteinChain": {
+          "sequence": "FAEYWNLL",
+          "count": 1,
+          "useStructureTemplate": true
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 1
+  },
+  {
+    "name": "MDM2_core_25_109__PMI_3_11",
+    "modelSeeds": [
+      101,
+      202,
+      303,
+      404,
+      505
+    ],
+    "sequences": [
+      {
+        "proteinChain": {
+          "sequence": "ETLVRPKPLLLKLLKSVGAQKDTYTMKEVLFYLGQYIMTKRLYDEKQQHIVYCSNDLLGDLFGVPSFSVKEHRKIYTMIYRNLVV",
+          "count": 1,
+          "useStructureTemplate": true
+        }
+      },
+      {
+        "proteinChain": {
+          "sequence": "FAEYWNLLS",
+          "count": 1,
+          "useStructureTemplate": true
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 1
+  },
+  {
+    "name": "MDM2_core_25_109__PMI_3_12",
+    "modelSeeds": [
+      101,
+      202,
+      303,
+      404,
+      505
+    ],
+    "sequences": [
+      {
+        "proteinChain": {
+          "sequence": "ETLVRPKPLLLKLLKSVGAQKDTYTMKEVLFYLGQYIMTKRLYDEKQQHIVYCSNDLLGDLFGVPSFSVKEHRKIYTMIYRNLVV",
+          "count": 1,
+          "useStructureTemplate": true
+        }
+      },
+      {
+        "proteinChain": {
+          "sequence": "FAEYWNLLSP",
+          "count": 1,
+          "useStructureTemplate": true
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 1
+  },
+  {
+    "name": "MDM2_core_25_109__p53_17_28_WT",
+    "modelSeeds": [
+      101,
+      202,
+      303,
+      404,
+      505
+    ],
+    "sequences": [
+      {
+        "proteinChain": {
+          "sequence": "ETLVRPKPLLLKLLKSVGAQKDTYTMKEVLFYLGQYIMTKRLYDEKQQHIVYCSNDLLGDLFGVPSFSVKEHRKIYTMIYRNLVV",
+          "count": 1,
+          "useStructureTemplate": true
+        }
+      },
+      {
+        "proteinChain": {
+          "sequence": "ETFSDLWKLLPE",
+          "count": 1,
+          "useStructureTemplate": true
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 1
+  },
+  {
+    "name": "MDM2_core_25_109__p53_E17A",
+    "modelSeeds": [
+      101,
+      202,
+      303,
+      404,
+      505
+    ],
+    "sequences": [
+      {
+        "proteinChain": {
+          "sequence": "ETLVRPKPLLLKLLKSVGAQKDTYTMKEVLFYLGQYIMTKRLYDEKQQHIVYCSNDLLGDLFGVPSFSVKEHRKIYTMIYRNLVV",
+          "count": 1,
+          "useStructureTemplate": true
+        }
+      },
+      {
+        "proteinChain": {
+          "sequence": "ATFSDLWKLLPE",
+          "count": 1,
+          "useStructureTemplate": true
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 1
+  },
+  {
+    "name": "MDM2_core_25_109__p53_T18A",
+    "modelSeeds": [
+      101,
+      202,
+      303,
+      404,
+      505
+    ],
+    "sequences": [
+      {
+        "proteinChain": {
+          "sequence": "ETLVRPKPLLLKLLKSVGAQKDTYTMKEVLFYLGQYIMTKRLYDEKQQHIVYCSNDLLGDLFGVPSFSVKEHRKIYTMIYRNLVV",
+          "count": 1,
+          "useStructureTemplate": true
+        }
+      },
+      {
+        "proteinChain": {
+          "sequence": "EAFSDLWKLLPE",
+          "count": 1,
+          "useStructureTemplate": true
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 1
+  },
+  {
+    "name": "MDM2_core_25_109__p53_F19A",
+    "modelSeeds": [
+      101,
+      202,
+      303,
+      404,
+      505
+    ],
+    "sequences": [
+      {
+        "proteinChain": {
+          "sequence": "ETLVRPKPLLLKLLKSVGAQKDTYTMKEVLFYLGQYIMTKRLYDEKQQHIVYCSNDLLGDLFGVPSFSVKEHRKIYTMIYRNLVV",
+          "count": 1,
+          "useStructureTemplate": true
+        }
+      },
+      {
+        "proteinChain": {
+          "sequence": "ETASDLWKLLPE",
+          "count": 1,
+          "useStructureTemplate": true
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 1
+  },
+  {
+    "name": "MDM2_core_25_109__p53_S20A",
+    "modelSeeds": [
+      101,
+      202,
+      303,
+      404,
+      505
+    ],
+    "sequences": [
+      {
+        "proteinChain": {
+          "sequence": "ETLVRPKPLLLKLLKSVGAQKDTYTMKEVLFYLGQYIMTKRLYDEKQQHIVYCSNDLLGDLFGVPSFSVKEHRKIYTMIYRNLVV",
+          "count": 1,
+          "useStructureTemplate": true
+        }
+      },
+      {
+        "proteinChain": {
+          "sequence": "ETFADLWKLLPE",
+          "count": 1,
+          "useStructureTemplate": true
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 1
+  },
+  {
+    "name": "MDM2_core_25_109__p53_D21A",
+    "modelSeeds": [
+      101,
+      202,
+      303,
+      404,
+      505
+    ],
+    "sequences": [
+      {
+        "proteinChain": {
+          "sequence": "ETLVRPKPLLLKLLKSVGAQKDTYTMKEVLFYLGQYIMTKRLYDEKQQHIVYCSNDLLGDLFGVPSFSVKEHRKIYTMIYRNLVV",
+          "count": 1,
+          "useStructureTemplate": true
+        }
+      },
+      {
+        "proteinChain": {
+          "sequence": "ETFSALWKLLPE",
+          "count": 1,
+          "useStructureTemplate": true
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 1
+  },
+  {
+    "name": "MDM2_core_25_109__p53_L22A",
+    "modelSeeds": [
+      101,
+      202,
+      303,
+      404,
+      505
+    ],
+    "sequences": [
+      {
+        "proteinChain": {
+          "sequence": "ETLVRPKPLLLKLLKSVGAQKDTYTMKEVLFYLGQYIMTKRLYDEKQQHIVYCSNDLLGDLFGVPSFSVKEHRKIYTMIYRNLVV",
+          "count": 1,
+          "useStructureTemplate": true
+        }
+      },
+      {
+        "proteinChain": {
+          "sequence": "ETFSDAWKLLPE",
+          "count": 1,
+          "useStructureTemplate": true
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 1
+  },
+  {
+    "name": "MDM2_core_25_109__p53_W23A",
+    "modelSeeds": [
+      101,
+      202,
+      303,
+      404,
+      505
+    ],
+    "sequences": [
+      {
+        "proteinChain": {
+          "sequence": "ETLVRPKPLLLKLLKSVGAQKDTYTMKEVLFYLGQYIMTKRLYDEKQQHIVYCSNDLLGDLFGVPSFSVKEHRKIYTMIYRNLVV",
+          "count": 1,
+          "useStructureTemplate": true
+        }
+      },
+      {
+        "proteinChain": {
+          "sequence": "ETFSDLAKLLPE",
+          "count": 1,
+          "useStructureTemplate": true
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 1
+  },
+  {
+    "name": "MDM2_core_25_109__p53_K24A",
+    "modelSeeds": [
+      101,
+      202,
+      303,
+      404,
+      505
+    ],
+    "sequences": [
+      {
+        "proteinChain": {
+          "sequence": "ETLVRPKPLLLKLLKSVGAQKDTYTMKEVLFYLGQYIMTKRLYDEKQQHIVYCSNDLLGDLFGVPSFSVKEHRKIYTMIYRNLVV",
+          "count": 1,
+          "useStructureTemplate": true
+        }
+      },
+      {
+        "proteinChain": {
+          "sequence": "ETFSDLWALLPE",
+          "count": 1,
+          "useStructureTemplate": true
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 1
+  },
+  {
+    "name": "MDM2_core_25_109__p53_L25A",
+    "modelSeeds": [
+      101,
+      202,
+      303,
+      404,
+      505
+    ],
+    "sequences": [
+      {
+        "proteinChain": {
+          "sequence": "ETLVRPKPLLLKLLKSVGAQKDTYTMKEVLFYLGQYIMTKRLYDEKQQHIVYCSNDLLGDLFGVPSFSVKEHRKIYTMIYRNLVV",
+          "count": 1,
+          "useStructureTemplate": true
+        }
+      },
+      {
+        "proteinChain": {
+          "sequence": "ETFSDLWKALPE",
+          "count": 1,
+          "useStructureTemplate": true
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 1
+  },
+  {
+    "name": "MDM2_core_25_109__p53_L26A",
+    "modelSeeds": [
+      101,
+      202,
+      303,
+      404,
+      505
+    ],
+    "sequences": [
+      {
+        "proteinChain": {
+          "sequence": "ETLVRPKPLLLKLLKSVGAQKDTYTMKEVLFYLGQYIMTKRLYDEKQQHIVYCSNDLLGDLFGVPSFSVKEHRKIYTMIYRNLVV",
+          "count": 1,
+          "useStructureTemplate": true
+        }
+      },
+      {
+        "proteinChain": {
+          "sequence": "ETFSDLWKLAPE",
+          "count": 1,
+          "useStructureTemplate": true
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 1
+  },
+  {
+    "name": "MDM2_core_25_109__p53_P27A",
+    "modelSeeds": [
+      101,
+      202,
+      303,
+      404,
+      505
+    ],
+    "sequences": [
+      {
+        "proteinChain": {
+          "sequence": "ETLVRPKPLLLKLLKSVGAQKDTYTMKEVLFYLGQYIMTKRLYDEKQQHIVYCSNDLLGDLFGVPSFSVKEHRKIYTMIYRNLVV",
+          "count": 1,
+          "useStructureTemplate": true
+        }
+      },
+      {
+        "proteinChain": {
+          "sequence": "ETFSDLWKLLAE",
+          "count": 1,
+          "useStructureTemplate": true
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 1
+  },
+  {
+    "name": "MDM2_core_25_109__p53_E28A",
+    "modelSeeds": [
+      101,
+      202,
+      303,
+      404,
+      505
+    ],
+    "sequences": [
+      {
+        "proteinChain": {
+          "sequence": "ETLVRPKPLLLKLLKSVGAQKDTYTMKEVLFYLGQYIMTKRLYDEKQQHIVYCSNDLLGDLFGVPSFSVKEHRKIYTMIYRNLVV",
+          "count": 1,
+          "useStructureTemplate": true
+        }
+      },
+      {
+        "proteinChain": {
+          "sequence": "ETFSDLWKLLPA",
+          "count": 1,
+          "useStructureTemplate": true
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 1
+  }
+]

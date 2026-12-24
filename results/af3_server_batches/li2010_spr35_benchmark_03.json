@@ -1,0 +1,282 @@
+[
+  {
+    "name": "MDMX_core_15_129__p53_K24A",
+    "modelSeeds": [
+      101,
+      202,
+      303,
+      404,
+      505
+    ],
+    "sequences": [
+      {
+        "proteinChain": {
+          "sequence": "SACRISPGQINQVRPKLPLLKILHAAGAQGEMFTVKEVMHYLGQYIMVKQLYDQQEQHMVYCGGDLLGELLGRQSFSVKDPSPLYDMLRKNLVTLATATTDAAQTLALAQDHSMD",
+          "count": 1,
+          "useStructureTemplate": true
+        }
+      },
+      {
+        "proteinChain": {
+          "sequence": "ETFSDLWALLPE",
+          "count": 1,
+          "useStructureTemplate": true
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 1
+  },
+  {
+    "name": "MDMX_core_15_129__p53_L25A",
+    "modelSeeds": [
+      101,
+      202,
+      303,
+      404,
+      505
+    ],
+    "sequences": [
+      {
+        "proteinChain": {
+          "sequence": "SACRISPGQINQVRPKLPLLKILHAAGAQGEMFTVKEVMHYLGQYIMVKQLYDQQEQHMVYCGGDLLGELLGRQSFSVKDPSPLYDMLRKNLVTLATATTDAAQTLALAQDHSMD",
+          "count": 1,
+          "useStructureTemplate": true
+        }
+      },
+      {
+        "proteinChain": {
+          "sequence": "ETFSDLWKALPE",
+          "count": 1,
+          "useStructureTemplate": true
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 1
+  },
+  {
+    "name": "MDMX_core_15_129__p53_L26A",
+    "modelSeeds": [
+      101,
+      202,
+      303,
+      404,
+      505
+    ],
+    "sequences": [
+      {
+        "proteinChain": {
+          "sequence": "SACRISPGQINQVRPKLPLLKILHAAGAQGEMFTVKEVMHYLGQYIMVKQLYDQQEQHMVYCGGDLLGELLGRQSFSVKDPSPLYDMLRKNLVTLATATTDAAQTLALAQDHSMD",
+          "count": 1,
+          "useStructureTemplate": true
+        }
+      },
+      {
+        "proteinChain": {
+          "sequence": "ETFSDLWKLAPE",
+          "count": 1,
+          "useStructureTemplate": true
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 1
+  },
+  {
+    "name": "MDMX_core_15_129__p53_P27A",
+    "modelSeeds": [
+      101,
+      202,
+      303,
+      404,
+      505
+    ],
+    "sequences": [
+      {
+        "proteinChain": {
+          "sequence": "SACRISPGQINQVRPKLPLLKILHAAGAQGEMFTVKEVMHYLGQYIMVKQLYDQQEQHMVYCGGDLLGELLGRQSFSVKDPSPLYDMLRKNLVTLATATTDAAQTLALAQDHSMD",
+          "count": 1,
+          "useStructureTemplate": true
+        }
+      },
+      {
+        "proteinChain": {
+          "sequence": "ETFSDLWKLLAE",
+          "count": 1,
+          "useStructureTemplate": true
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 1
+  },
+  {
+    "name": "MDMX_core_15_129__p53_E28A",
+    "modelSeeds": [
+      101,
+      202,
+      303,
+      404,
+      505
+    ],
+    "sequences": [
+      {
+        "proteinChain": {
+          "sequence": "SACRISPGQINQVRPKLPLLKILHAAGAQGEMFTVKEVMHYLGQYIMVKQLYDQQEQHMVYCGGDLLGELLGRQSFSVKDPSPLYDMLRKNLVTLATATTDAAQTLALAQDHSMD",
+          "count": 1,
+          "useStructureTemplate": true
+        }
+      },
+      {
+        "proteinChain": {
+          "sequence": "ETFSDLWKLLPA",
+          "count": 1,
+          "useStructureTemplate": true
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 1
+  },
+  {
+    "name": "MDMX_core_15_129__p53_17_26",
+    "modelSeeds": [
+      101,
+      202,
+      303,
+      404,
+      505
+    ],
+    "sequences": [
+      {
+        "proteinChain": {
+          "sequence": "SACRISPGQINQVRPKLPLLKILHAAGAQGEMFTVKEVMHYLGQYIMVKQLYDQQEQHMVYCGGDLLGELLGRQSFSVKDPSPLYDMLRKNLVTLATATTDAAQTLALAQDHSMD",
+          "count": 1,
+          "useStructureTemplate": true
+        }
+      },
+      {
+        "proteinChain": {
+          "sequence": "ETFSDLWKLL",
+          "count": 1,
+          "useStructureTemplate": true
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 1
+  },
+  {
+    "name": "MDMX_core_15_129__p53_18_26",
+    "modelSeeds": [
+      101,
+      202,
+      303,
+      404,
+      505
+    ],
+    "sequences": [
+      {
+        "proteinChain": {
+          "sequence": "SACRISPGQINQVRPKLPLLKILHAAGAQGEMFTVKEVMHYLGQYIMVKQLYDQQEQHMVYCGGDLLGELLGRQSFSVKDPSPLYDMLRKNLVTLATATTDAAQTLALAQDHSMD",
+          "count": 1,
+          "useStructureTemplate": true
+        }
+      },
+      {
+        "proteinChain": {
+          "sequence": "TFSDLWKLL",
+          "count": 1,
+          "useStructureTemplate": true
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 1
+  },
+  {
+    "name": "MDMX_core_15_129__p53_19_26",
+    "modelSeeds": [
+      101,
+      202,
+      303,
+      404,
+      505
+    ],
+    "sequences": [
+      {
+        "proteinChain": {
+          "sequence": "SACRISPGQINQVRPKLPLLKILHAAGAQGEMFTVKEVMHYLGQYIMVKQLYDQQEQHMVYCGGDLLGELLGRQSFSVKDPSPLYDMLRKNLVTLATATTDAAQTLALAQDHSMD",
+          "count": 1,
+          "useStructureTemplate": true
+        }
+      },
+      {
+        "proteinChain": {
+          "sequence": "FSDLWKLL",
+          "count": 1,
+          "useStructureTemplate": true
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 1
+  },
+  {
+    "name": "MDMX_core_15_129__p53_19_27",
+    "modelSeeds": [
+      101,
+      202,
+      303,
+      404,
+      505
+    ],
+    "sequences": [
+      {
+        "proteinChain": {
+          "sequence": "SACRISPGQINQVRPKLPLLKILHAAGAQGEMFTVKEVMHYLGQYIMVKQLYDQQEQHMVYCGGDLLGELLGRQSFSVKDPSPLYDMLRKNLVTLATATTDAAQTLALAQDHSMD",
+          "count": 1,
+          "useStructureTemplate": true
+        }
+      },
+      {
+        "proteinChain": {
+          "sequence": "FSDLWKLLP",
+          "count": 1,
+          "useStructureTemplate": true
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 1
+  },
+  {
+    "name": "MDMX_core_15_129__p53_19_28",
+    "modelSeeds": [
+      101,
+      202,
+      303,
+      404,
+      505
+    ],
+    "sequences": [
+      {
+        "proteinChain": {
+          "sequence": "SACRISPGQINQVRPKLPLLKILHAAGAQGEMFTVKEVMHYLGQYIMVKQLYDQQEQHMVYCGGDLLGELLGRQSFSVKDPSPLYDMLRKNLVTLATATTDAAQTLALAQDHSMD",
+          "count": 1,
+          "useStructureTemplate": true
+        }
+      },
+      {
+        "proteinChain": {
+          "sequence": "FSDLWKLLPE",
+          "count": 1,
+          "useStructureTemplate": true
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 1
+  }
+]

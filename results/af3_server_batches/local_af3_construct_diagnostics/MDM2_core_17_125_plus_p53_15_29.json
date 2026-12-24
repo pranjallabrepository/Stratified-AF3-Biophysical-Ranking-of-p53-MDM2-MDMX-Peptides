@@ -1,0 +1,26 @@
+{
+  "name": "MDM2_core_17_125_plus_p53_15_29",
+  "modelSeeds": [
+    101,
+    202,
+    303,
+    404,
+    505
+  ],
+  "sequences": [
+    {
+      "protein": {
+        "id": "A",
+        "sequence": "SQIPASEQETLVRPKPLLLKLLKSVGAQKDTYTMKEVLFYLGQYIMTKRLYDEKQQHIVYCSNDLLGDLFGVPSFSVKEHRKIYTMIYRNLVVVNQQESSDSGTSVSEN"
+      }
+    },
+    {
+      "protein": {
+        "id": "B",
+        "sequence": "SQETFSDLWKLLPEN"
+      }
+    }
+  ],
+  "dialect": "alphafold3",
+  "version": 4
+}

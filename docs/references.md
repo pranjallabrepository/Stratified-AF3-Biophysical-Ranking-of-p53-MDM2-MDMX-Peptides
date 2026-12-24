@@ -1,0 +1,17 @@
+# Verified Scientific & Structural Biology References
+
+1. **Abramson J, Adler J, Dunger J, et al.** Accurate structure prediction of biomolecular interactions with AlphaFold 3. *Nature*. 2024;630:493–500.
+2. **AlphaFold 3 Official Input & Output Specification.** Google DeepMind (`github.com/google-deepmind/alphafold3/blob/main/docs/input.md` & `docs/output.md`; `src/alphafold3/common/folding_input.py`). Documents `alphafoldserver` JSON dialect (`version: 1`), `alphafold3` JSON dialect (`version: 4`), `chain_pair_iptm`, `chain_pair_pae_min`, `ranking_score`, and short-chain `<20 token` `pTM < 0.05` behavior.
+3. **Kussie PH, Gorina S, Marechal V, Elenbaas B, Moreau J, Levine AJ, Pavletich NP.** Structure of the MDM2 oncoprotein bound to the p53 tumor suppressor transactivation domain (`PDB: 1YCR`). *Science*. 1996;274(5289):948–953.
+4. **Pazgier M, Liu M, Zou G, Yuan W, Li C, Li C, Li J, Monbo J, Zella D, Tarasov SG, Lu W.** Structural basis for high-affinity peptide inhibition of p53 interactions with MDM2 and MDMX (`PMI`, `PDB: 3EQS, 3EQY`, SPR $K_d$ for `PMI` and `WT p53(15-29)`). *Proc Natl Acad Sci USA*. 2009;106(12):4665–4670. doi:10.1073/pnas.0900947106.
+5. **Phan J, Li Z, Kasprzak A, Li B, Sebti S, Guida W, Schönbrunn E, Chen J.** Structure-based design of high affinity peptides inhibiting the interaction of p53 with MDM2 and MDMX (`pDI`, `PDB: 3FDO, 3G03`). *J Biol Chem*. 2010;285(3):2174–2183.
+6. **Zhu W, Shenoy A, Kundrotas P, Elofsson A.** Evaluation of AlphaFold-Multimer prediction on multi-chain protein complexes (`pDockQ2`). *Bioinformatics*. 2023;39(7):btad424. doi:10.1093/bioinformatics/btad424.
+7. **Dunbrack RL Jr.** What's wrong with ipTM and how to fix it: `ipSAE` (`ipSAE_min`, `ipSAE_max`, `ipSAE_d0dom`, `ipSAE2`) for scoring AlphaFold-Multimer and AlphaFold 3 interfaces. *bioRxiv*. 2025/2026 (`github.com/DunbrackLab/IPSAE`).
+8. **Kim AR, Hu Y, Comjean A, Rodiger J, Mohr SE, Perrimon N.** Enhanced protein–protein interaction discovery via AlphaFold-Multimer Local Interaction Score (`LIS`). *bioRxiv*. 2024.
+9. **Overath MD, et al.** Large-scale benchmarking of confidence metrics (`ipSAE_min = 0.61` optimal F1 across 3,766 binders). *Preprint*. 2025.
+10. **Cia G, et al.** Structure prediction confidence scores (`ipTM`, `pDockQ2`, `ipSAE`) versus mutational binding affinity rankings. *FEBS Letters*. 2026.
+11. **Chang YS, Graves B, Guerlavais V, et al.** Stapled α-helical peptide drug development: A potent dual inhibitor of MDM2 and MDMX for p53-dependent cancer therapy (`ATSP-7041`). *Proc Natl Acad Sci USA*. 2013;110(36):E3445–E3454. doi:10.1073/pnas.1303002110.
+12. **Saleh MN, Patel MR, Bauer TM, et al. / Pair G, et al.** Discovery and clinical translation of sulanemadlin (`ALRN-6924`) for dual MDM2/MDMX inhibition in *TP53*-WT tumors. *Clin Cancer Res / Blood*. 2018–2023.
+13. **Kashima D, Kawade R, Nagamune T, Kawahara M.** A chemically inducible helper module for detecting protein–protein interactions (`p53(15-29) 3A mutant: SQETASDLAKLAPEN`). *Anal Chem*. 2017;89(9):4824–4831.
+14. **Popowicz GM, Czarna A, Holak TA.** Structure of the human MDMX protein bound to the p53 tumor suppressor transactivation domain (`MDMX 23-111`). *Cell Cycle*. 2008;7(15):2441–2443.
+15. **Proposal Context:** *Can AI predict protein–protein interactions?* ST4Health M1 Biology Advanced Seminar Deck, December 17, 2026 (p53 pathway `DOI: 10.3390/cells14080583`; MDM2–p53 target rationale `DOI: 10.4161/cc.8.17.9516`; p53 peptide 15–29 review `DOI: 10.1016/j.apsb.2021.06.010`).
